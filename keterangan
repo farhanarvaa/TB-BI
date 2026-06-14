@@ -1,0 +1,30 @@
+STRUKTUR FOLDER PROYEK BUSINESS INTELLIGENCE (BI)
+
+Proyek ini telah direstrukturisasi sesuai dengan standar arsitektur sistem informasi bisnis inteligens:
+
+1. .streamlit/
+   Menyimpan konfigurasi server Streamlit (misalnya config.toml, tema warna, dll).
+
+2. cache/
+   Digunakan untuk menyimpan data cache sementara, mempercepat performa reload halaman Streamlit.
+
+3. dashboard/
+   Berisi berkas utama aplikasi antarmuka/dashboard (app.py) yang menampilkan visualisasi data.
+
+4. ETL/
+   Berisi berkas skrip pemrosesan data (etl_to_mysql.py) yang memindahkan data mentah (CSV) ke MySQL.
+
+5. models/
+   Folder opsional untuk menyimpan model machine learning atau file analitik prediktif jika dikembangkan lebih lanjut.
+
+6. data mart.sql
+   Berkas inisialisasi basis data MySQL lokal (membuat skema dataco_db dan hak akses user).
+
+7. dump-db_padam.sql
+   Berkas dump SQL cadangan untuk replikasi data PDAM atau transaksi terkait.
+
+8. keterangan
+   Berkas teks penjelasan arsitektur dan struktur folder proyek ini (berkas yang sedang Anda baca).
+
+9. requirements.txt
+   Daftar library/dependensi Python yang digunakan proyek ini agar berjalan dengan lancar.
